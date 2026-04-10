@@ -1,0 +1,7 @@
+{
+  "rows_in": 43750,
+  "duplicates_removed": 350,
+  "nulls_dropped": 0,
+  "outliers_clipped": 0,
+  "rows_out": 43400
+}

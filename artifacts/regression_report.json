@@ -1,0 +1,77 @@
+{
+  "nested_cv_fold_summary": [
+    {
+      "fold": 0,
+      "best_model": "LinearRegression",
+      "LinearRegression_rmse": 0.003046640526037018,
+      "LinearRegression_mae": 0.0025336213243304503,
+      "LinearRegression_r2": 0.9933293165855402,
+      "RandomForest_rmse": 0.004919791972009802,
+      "RandomForest_mae": 0.003880250031281284,
+      "RandomForest_r2": 0.9826051223100986,
+      "XGBoost_rmse": 0.003519954951298496,
+      "XGBoost_mae": 0.0028925330631931617,
+      "XGBoost_r2": 0.991095652278872
+    },
+    {
+      "fold": 1,
+      "best_model": "LinearRegression",
+      "LinearRegression_rmse": 0.0030531637042372863,
+      "LinearRegression_mae": 0.0025444349566324737,
+      "LinearRegression_r2": 0.9930562853993125,
+      "RandomForest_rmse": 0.00475425752688199,
+      "RandomForest_mae": 0.0037883926780949047,
+      "RandomForest_r2": 0.9831632956450728,
+      "XGBoost_rmse": 0.0034471083316202763,
+      "XGBoost_mae": 0.002844176618953546,
+      "XGBoost_r2": 0.9911488124197816
+    },
+    {
+      "fold": 2,
+      "best_model": "LinearRegression",
+      "LinearRegression_rmse": 0.0030862624856898106,
+      "LinearRegression_mae": 0.002570629786439499,
+      "LinearRegression_r2": 0.9931378507707616,
+      "RandomForest_rmse": 0.004943196352502916,
+      "RandomForest_mae": 0.00390416527777778,
+      "RandomForest_r2": 0.9823960485570634,
+      "XGBoost_rmse": 0.003551402054491458,
+      "XGBoost_mae": 0.0029417813900113102,
+      "XGBoost_r2": 0.9909135524995369
+    }
+  ],
+  "oof_stacking_overall": {
+    "rmse": 0.0030620713702949136,
+    "mae": 0.002549562022467474,
+    "r2": 0.9931760537509684
+  },
+  "final_xgb_best_params": {
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "n_estimators": 250
+  },
+  "sensitivity_seasonality_perturb_20pct": {
+    "mean_abs_delta_up": 3.1583389500156045e-05,
+    "mean_abs_delta_down": 2.218999907199759e-05
+  },
+  "stratified_mae_oof": {
+    "Category": {
+      "Skincare": 0.0025214048905714244,
+      "Bodycare": 0.002551333888450892,
+      "Makeup": 0.0025980806825082205
+    },
+    "Season": {
+      "Spring": 0.0025458718317097635,
+      "Rainy": 0.0025162906857132445,
+      "Summer": 0.002565852711924462,
+      "Winter": 0.0025703949362675476
+    },
+    "price_tier": {
+      "high": 0.002529363611955547,
+      "low": 0.0025741987830238872,
+      "mid": 0.0025451210461839508
+    }
+  },
+  "shap_plot": "C:\\Users\\nicho\\OneDrive\\Documents\\MSE433_Final\\report\\figures\\shap_summary_xgb.png",
+  "n_samples": 18000
+}
